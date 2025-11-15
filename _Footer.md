@@ -21,10 +21,4 @@ This project is licensed under the [MIT License](https://opensource.org/licenses
 
 ---
 
-## Contribute
-
-We welcome contributions! Please check out our [Contributing Guidelines](./CONTRIBUTING) to get started.
-
----
-
 **Last updated**: `YYYY-MM-DD`
