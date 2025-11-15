@@ -1,19 +1,7 @@
-# Project Overview
+# Project Introduction
 
-Welcome to the official documentation for **Project Name**.  
+Welcome to the official documentation for **AI Teaching Tools**.  
 This wiki provides guides, references, and resources to help you understand and use the project.
-
----
-
-## Sections
-
-- [Getting Started](./Getting-Started) – Installation and setup instructions.
-- [Architecture](./Architecture) – Overview of system design and components.
-- [Git Workflow](./Git-Workflow) - Team Rules/Expectations in terms of Git Workflow
-- [Usage Guide](./Usage-Guide) – How to use the project with examples.
-- [API Reference](./API-Reference) – Documentation for available APIs.
-- [Configuration](./Configuration) – Environment variables and settings.
-- [FAQ](./FAQ) – Frequently asked questions and troubleshooting.
 
 ---
 
@@ -27,28 +15,13 @@ Provide a brief description of the project:
 
 ---
 
-## Requirements
+## Table of Contents
 
-List the prerequisites for using the project:
-
-- Programming language and version
-- Required libraries or frameworks
-- Supported operating systems
+- [Getting Started](./Getting-Started) – Installation and setup instructions.
+- [Design Rules](./Design-Rules) – Guidelines and best practices for designing within the project.
+- [Git Workflow](./Git-Workflow) – Team rules and expectations in terms of Git workflow.
+- [Testing/Review Standards](./Testing-Review-Standards) – Expectations for testing and code review processes.
+- [Framework Requirements](./Framework-Requirements) – Required frameworks and libraries for the project.
+- [Useful References](./Useful-References) – Links to documentation, articles, and other helpful resources.
 
 ---
-
-## Quick Start
-
-```bash
-# Clone the repository
-git clone https://github.com/your/repo.git
-
-# Navigate to project
-cd repo
-
-# Install dependencies
-# Example for Node.js
-npm install
-
-# Run the project
-npm start
