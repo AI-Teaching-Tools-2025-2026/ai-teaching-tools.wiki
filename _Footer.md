@@ -2,7 +2,7 @@
 
 ## About This Wiki
 
-This Wiki is maintained by the **Project Name** team to help users and developers understand and contribute to the project.  
+This Wiki is maintained by the **AI Teaching Tools** team to help users and developers understand and contribute to the project.  
 If you have any questions, feel free to open an issue or contact the team.
 
 ---
