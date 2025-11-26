@@ -1,4 +1,3 @@
-## Getting Started
 ### Prerequisites
 - [Git](https://git-scm.com/install/)
 - [Node.js 18.x or higher](https://nodejs.org/en/download)
