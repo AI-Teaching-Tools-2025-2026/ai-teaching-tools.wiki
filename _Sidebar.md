@@ -2,10 +2,8 @@
 
 - [Home](./Home)
 - [Getting Started](./Getting-Started)
-- [Design Rules](./Design-Rules)
 - [Git Workflow](./Git-Workflow)
 - [Testing/Review Standards](./Testing-Review-Standards)
-- [Framework Requirements](./Framework-Requirements)
 - [Useful References](./Useful-References)
 
 ---
