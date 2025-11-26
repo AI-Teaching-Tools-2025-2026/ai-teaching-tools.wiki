@@ -7,11 +7,8 @@ This wiki provides guides, references, and resources to help you understand and 
 
 ## Overview
 
-Provide a brief description of the project:
-
-- What the project does
-- Why it exists
-- Who it is for
+This project rovides tools for instructors to create custom AI-enhanced learning experiences and view insights into how students learn and where they struggle.
+Our goal is to help educators personalize teaching at scale and intervene earlier by understanding student learning patterns.
 
 ---
 
