@@ -8,17 +8,19 @@ If you have any questions, feel free to open an issue or contact the team.
 ---
 
 ## Contact
-
-- [Project Repository](https://github.com/username/project-repo)  
-- [Open an Issue](https://github.com/username/project-repo/issues)  
-- [Email the Team](mailto:team@example.com)
-
----
-
-## License
-
-This project is licensed under the [MIT License](https://opensource.org/licenses/MIT).
+| Team Member | Email |
+| --- | ---|
+| Joe Slade | joseph.slade@oregonstate.edu |
+| Katie Kimura | kimuraka@oregonstate.edu |
+| Dylan Liu | liudy@oregonstate.edu |
+| Alina Hyk | hyak@oregonstate.edu |
+| Annabel Wang | wanganna@oregonstate.edu |
+| Brendon Tran | tranbren@oregonstate.edu |
 
 ---
 
-**Last updated**: `YYYY-MM-DD`
+## Collaborators
+
+- **AI Education Labs, Inc.** (Startup)
+- **Applied Social Cognition Lab**, Oregon State University – School of Psychological Science
+
