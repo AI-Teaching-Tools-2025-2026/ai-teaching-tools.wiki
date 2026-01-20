@@ -40,7 +40,7 @@
    > [!NOTE] 
    > Get this information by contacting one of the team members. 
 
-6. Run the development server (depending on os):
+6. Run the development server:
    ```bash
    # For Windows Development Env
    npm run start-all
