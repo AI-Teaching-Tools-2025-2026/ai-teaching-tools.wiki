@@ -40,14 +40,14 @@
    > [!NOTE] 
    > Get this information by contacting one of the team members. 
 
-6. Run the development server (requires two terminal instances):
+6. Run the development server (depending on os):
    ```bash
-   # For frontend, from the root directory
-   npm run dev
+   # For Windows Development Env
+   npm run start-all
    ```
    ```bash
-   # For Backend, from the backend directory
-   python -m uvicorn main:app --reload
+   # For Mac Development Env
+   nom run start-all-mac
    ```
 
 4. Open [http://localhost:3000](http://localhost:3000) in your browser
