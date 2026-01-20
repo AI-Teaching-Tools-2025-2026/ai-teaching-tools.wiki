@@ -5,7 +5,7 @@
 - npm (comes with Node.js download)
 - [pip](https://pypi.org/project/pip/)
 
-### Develoment Setup
+### Development Setup
 1. **Clone the repository** from GitHub
    ```bash
    git clone https://github.com/ai-teaching-tools.git
