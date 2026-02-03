@@ -10,9 +10,9 @@ Use the following branches to keep the codebase organized and stable:
 - `user_name/hotfix/<name>`: Critical fixes that must be applied to `main` immediately.
 
 Examples:
-- feature/api-endpoints
-- bugfix/navbar-overflow
-- hotfix/login-timeout
+- tranbren/feature/api-endpoints
+- liud/bugfix/navbar-overflow
+- user_name/hotfix/login-timeout
 
 ## Workflow Steps
 
