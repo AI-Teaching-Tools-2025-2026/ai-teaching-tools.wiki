@@ -1,4 +1,4 @@
-This section outlines expectations for code quality, testing, and pull requests.
+This section outlines expectations for code quality, review expectations, and pull requests.
 
 ## Pull Request Requirements
 
