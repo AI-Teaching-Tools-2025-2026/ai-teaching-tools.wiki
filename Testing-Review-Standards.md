@@ -17,17 +17,7 @@ Every PR must include:
 - Functions and components should remain small and focused.
 - Avoid duplicating logic; refactor when necessary.
 - All new code must be documented where appropriate.
-
-## Testing Standards
-
-- All new features must include automated tests when possible.
-- Test coverage should not decrease.
-- Tests should be deterministic and isolated.
-- Include tests for:
-  - Expected behavior
-  - Edge cases
-  - Error handling
-- Run the full test suite before submitting a PR.
+- Run `npm run lint` before every push to run lint refactoring.
 
 ## Review Expectations
 
