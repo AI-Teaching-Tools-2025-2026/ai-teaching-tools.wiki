@@ -8,5 +8,5 @@
 ---
 
 ### Quick Links
-- [Open an Issue](https://github.com/username/project/issues)
-- [Main Repository](https://github.com/username/project)
+- [Open an Issue](https://github.com/AI-Teaching-Tools-2025-2026/ai-teaching-tools/issues)
+- [Main Repository](https://github.com/AI-Teaching-Tools-2025-2026/ai-teaching-tools)
