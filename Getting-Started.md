@@ -4,6 +4,7 @@
 - [Python 3.x or higher](https://www.python.org/downloads/) 
 - npm (comes with Node.js download)
 - [pip](https://pypi.org/project/pip/)
+- Move your .env file into your root directory
 
 ### Development Setup
 1. **Clone the repository** from GitHub
@@ -35,7 +36,6 @@
    pip install -r requirements.txt
    ```
    > [!NOTE]
-   > Please move your .env file into the root directory.
    > If you update any package or dependency, run `pip freeze > requirements.txt` to capture the updated versions, then commit and push the changes to the repository.
 5. Set up environment variables (create a `.env.local` file):
    > [!NOTE] 
