@@ -35,6 +35,7 @@
    pip install -r requirements.txt
    ```
    > [!NOTE]
+   > Please move your .env file into the root directory.
    > If you update any package or dependency, run `pip freeze > requirements.txt` to capture the updated versions, then commit and push the changes to the repository.
 5. Set up environment variables (create a `.env.local` file):
    > [!NOTE] 
